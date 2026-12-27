@@ -1,0 +1,7 @@
+name = "Mazya43"
+version = "0.1.0"
+defaultTargets = ["verify"]
+
+[[lean_exe]]
+name = "verify"
+root = "Mazya43"
