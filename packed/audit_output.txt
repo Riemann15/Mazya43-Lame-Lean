@@ -1,0 +1,156 @@
+Try this:
+  [apply] ring_nf
+  
+  The `ring` tactic failed to close the goal. Use `ring_nf` to obtain a normal form.
+    
+  Note that `ring` works primarily in *commutative* rings. If you have a noncommutative ring, abelian group or module, consider using `noncomm_ring`, `abel` or `module` instead.
+/workspace/scratch/21954c4c7e6b/Mazya43-Lame-Lean/analytic/FourierBridge.lean:66:20: warning: Unused tactic linter: `<;>` can be replaced with `;`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+/workspace/scratch/21954c4c7e6b/Mazya43-Lame-Lean/analytic/FourierBridge.lean:66:20: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'Mazya43Fourier.mode_interval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Mazya43Fourier.mode_box' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Mazya43Fourier.mode3_box' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Mazya43Fourier.mode3_integrable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Mazya43Fourier.finite_sum_integral' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Mazya43Fourier.mode3_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Mazya43Fourier.product_integral' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Mazya43Fourier.weighted_square_integral' depends on axioms: [propext, Classical.choice, Quot.sound]
+=== PackedBasic ===
+=== PackedG1 ===
+'Mazya43Packed.G1.linear_value' does not depend on any axioms
+'Mazya43Packed.G1.square_value' does not depend on any axioms
+=== PackedG2 ===
+'Mazya43Packed.G2.linear_value' does not depend on any axioms
+'Mazya43Packed.G2.square_value' does not depend on any axioms
+=== PackedG3 ===
+'Mazya43Packed.G3.linear_value' does not depend on any axioms
+'Mazya43Packed.G3.square_value' does not depend on any axioms
+=== PackedH ===
+'Mazya43Packed.H.linear_value' does not depend on any axioms
+'Mazya43Packed.H.square_value' does not depend on any axioms
+=== WitnessG1 ===
+'Mazya43Packed.G1.certificateRe_packs' does not depend on any axioms
+'Mazya43Packed.G1.certificateRe_shape' does not depend on any axioms
+'Mazya43Packed.G1.certificateIm_packs' does not depend on any axioms
+'Mazya43Packed.G1.certificateIm_shape' does not depend on any axioms
+'Mazya43Packed.G1.certificate_bound' does not depend on any axioms
+'Mazya43Packed.G1.linearWeightRe_packs' does not depend on any axioms
+'Mazya43Packed.G1.linearWeightRe_shape' does not depend on any axioms
+'Mazya43Packed.G1.linearWeightIm_packs' does not depend on any axioms
+'Mazya43Packed.G1.linearWeightIm_shape' does not depend on any axioms
+'Mazya43Packed.G1.linearWeight_bound' does not depend on any axioms
+'Mazya43Packed.G1.squareWeightRe_packs' does not depend on any axioms
+'Mazya43Packed.G1.squareWeightRe_shape' does not depend on any axioms
+'Mazya43Packed.G1.squareWeightIm_packs' does not depend on any axioms
+'Mazya43Packed.G1.squareWeightIm_shape' does not depend on any axioms
+'Mazya43Packed.G1.squareWeight_bound' does not depend on any axioms
+=== WitnessG2 ===
+'Mazya43Packed.G2.certificateRe_packs' does not depend on any axioms
+'Mazya43Packed.G2.certificateRe_shape' does not depend on any axioms
+'Mazya43Packed.G2.certificateIm_packs' does not depend on any axioms
+'Mazya43Packed.G2.certificateIm_shape' does not depend on any axioms
+'Mazya43Packed.G2.certificate_bound' does not depend on any axioms
+'Mazya43Packed.G2.linearWeightRe_packs' does not depend on any axioms
+'Mazya43Packed.G2.linearWeightRe_shape' does not depend on any axioms
+'Mazya43Packed.G2.linearWeightIm_packs' does not depend on any axioms
+'Mazya43Packed.G2.linearWeightIm_shape' does not depend on any axioms
+'Mazya43Packed.G2.linearWeight_bound' does not depend on any axioms
+'Mazya43Packed.G2.squareWeightRe_packs' does not depend on any axioms
+'Mazya43Packed.G2.squareWeightRe_shape' does not depend on any axioms
+'Mazya43Packed.G2.squareWeightIm_packs' does not depend on any axioms
+'Mazya43Packed.G2.squareWeightIm_shape' does not depend on any axioms
+'Mazya43Packed.G2.squareWeight_bound' does not depend on any axioms
+=== WitnessG3 ===
+'Mazya43Packed.G3.certificateRe_packs' does not depend on any axioms
+'Mazya43Packed.G3.certificateRe_shape' does not depend on any axioms
+'Mazya43Packed.G3.certificateIm_packs' does not depend on any axioms
+'Mazya43Packed.G3.certificateIm_shape' does not depend on any axioms
+'Mazya43Packed.G3.certificate_bound' does not depend on any axioms
+'Mazya43Packed.G3.linearWeightRe_packs' does not depend on any axioms
+'Mazya43Packed.G3.linearWeightRe_shape' does not depend on any axioms
+'Mazya43Packed.G3.linearWeightIm_packs' does not depend on any axioms
+'Mazya43Packed.G3.linearWeightIm_shape' does not depend on any axioms
+'Mazya43Packed.G3.linearWeight_bound' does not depend on any axioms
+'Mazya43Packed.G3.squareWeightRe_packs' does not depend on any axioms
+'Mazya43Packed.G3.squareWeightRe_shape' does not depend on any axioms
+'Mazya43Packed.G3.squareWeightIm_packs' does not depend on any axioms
+'Mazya43Packed.G3.squareWeightIm_shape' does not depend on any axioms
+'Mazya43Packed.G3.squareWeight_bound' does not depend on any axioms
+=== WitnessH ===
+'Mazya43Packed.H.certificateRe_packs' does not depend on any axioms
+'Mazya43Packed.H.certificateRe_shape' does not depend on any axioms
+'Mazya43Packed.H.certificateIm_packs' does not depend on any axioms
+'Mazya43Packed.H.certificateIm_shape' does not depend on any axioms
+'Mazya43Packed.H.certificate_bound' does not depend on any axioms
+'Mazya43Packed.H.linearWeightRe_packs' does not depend on any axioms
+'Mazya43Packed.H.linearWeightRe_shape' does not depend on any axioms
+'Mazya43Packed.H.linearWeightIm_packs' does not depend on any axioms
+'Mazya43Packed.H.linearWeightIm_shape' does not depend on any axioms
+'Mazya43Packed.H.linearWeight_bound' does not depend on any axioms
+'Mazya43Packed.H.squareWeightRe_packs' does not depend on any axioms
+'Mazya43Packed.H.squareWeightRe_shape' does not depend on any axioms
+'Mazya43Packed.H.squareWeightIm_packs' does not depend on any axioms
+'Mazya43Packed.H.squareWeightIm_shape' does not depend on any axioms
+'Mazya43Packed.H.squareWeight_bound' does not depend on any axioms
+=== PackedCertificate ===
+'Mazya43Packed.packed_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Mazya43Packed.packed_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Mazya43Packed.packed_negative' depends on axioms: [propext, Classical.choice, Quot.sound]
+=== PackedMath ===
+'Mazya43PackedMath.encode_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Mazya43PackedMath.encode_split' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Mazya43PackedMath.read_split' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Mazya43PackedMath.read_encode' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Mazya43PackedMath.read_polynomial' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Mazya43PackedMath.read_product' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Mazya43PackedMath.read_weighted_square' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Mazya43PackedMath.radix49_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Mazya43PackedMath.readDigit_shift' depends on axioms: [propext, Classical.choice, Quot.sound]
+=== TreeMath ===
+/tmp/mazya43-packed-1r50zgev/TreeMath.lean:53:38: warning: This simp argument is unused:
+  Int.natCast_natAbs
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [blockMajor, blockBound, ih]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'Mazya43TreeMath.tree_eval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Mazya43TreeMath.tree_major_eval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Mazya43TreeMath.dom_tree' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Mazya43TreeMath.gdom_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Mazya43TreeMath.gdom_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Mazya43TreeMath.pcoeff_of_eval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Mazya43TreeMath.product_tree_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Mazya43TreeMath.square_tree_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+=== PackedPolynomial ===
+'Mazya43PolynomialCertificate.G1_linear_polynomial' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Mazya43PolynomialCertificate.G1_square_polynomial' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Mazya43PolynomialCertificate.G2_linear_polynomial' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Mazya43PolynomialCertificate.G2_square_polynomial' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Mazya43PolynomialCertificate.G3_linear_polynomial' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Mazya43PolynomialCertificate.G3_square_polynomial' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Mazya43PolynomialCertificate.H_linear_polynomial' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Mazya43PolynomialCertificate.H_square_polynomial' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Mazya43PolynomialCertificate.polynomial_lower_eq_packed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Mazya43PolynomialCertificate.polynomial_lower_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Mazya43PolynomialCertificate.polynomial_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Mazya43PolynomialCertificate.polynomial_defect_negative' depends on axioms: [propext, Classical.choice, Quot.sound]
+=== FrequencyBridge ===
+/tmp/mazya43-packed-1r50zgev/FrequencyBridge.lean:48:25: warning: Unused tactic linter: `<;>` can be replaced with `;`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+/tmp/mazya43-packed-1r50zgev/FrequencyBridge.lean:48:25: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+/tmp/mazya43-packed-1r50zgev/FrequencyBridge.lean:73:2: warning: Unused tactic linter: `change (_ : ℤ) = _` does not change the goal.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+'Mazya43Frequency.tree_shape_semantic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Mazya43Frequency.freq_bounded' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Mazya43Frequency.freqCode_decode' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Mazya43Frequency.zero_iff_index₂' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Mazya43Frequency.zero_iff_index₃' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS: 105 new kernel-audited declarations. No full PDE theorem claimed.
