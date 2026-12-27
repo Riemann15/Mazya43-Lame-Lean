@@ -1,0 +1,138 @@
+Mazya43Analytic.lean:143:2: warning: Unused tactic linter: `<;>` can be replaced with `;`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Mazya43Analytic.lean:143:2: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+Mazya43Analytic.lean:183:2: warning: Unused tactic linter: `<;>` can be replaced with `;`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Mazya43Analytic.lean:183:2: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+Mazya43Analytic.lean:199:19: warning: Unused tactic linter: `<;>` can be replaced with `;`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Mazya43Analytic.lean:200:41: warning: Unused tactic linter: `<;>` can be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Mazya43Analytic.lean:200:45: warning: Unused tactic linter: `ring` is never executed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Mazya43Analytic.lean:200:45: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+Mazya43Analytic.lean:199:19: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+Mazya43Analytic.lean:232:48: warning: Variable name `hb₂` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hb₂
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+Mazya43Analytic.lean:286:27: warning: This simp argument is unused:
+  deriv_mul
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [partialV, explicitPartialV, v, v₁, v₂, v₃, Function.update, deriv_sub, deriv_add, deriv_const_mul,
+    deriv_mul_const]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Mazya43Analytic.lean:286:38: warning: This simp argument is unused:
+  deriv_sub
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [partialV, explicitPartialV, v, v₁, v₂, v₃, Function.update, deriv_mul, deriv_add, deriv_const_mul,
+    deriv_mul_const]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Mazya43Analytic.lean:286:49: warning: This simp argument is unused:
+  deriv_add
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [partialV, explicitPartialV, v, v₁, v₂, v₃, Function.update, deriv_mul, deriv_sub, deriv_const_mul,
+    deriv_mul_const]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Mazya43Analytic.lean:286:60: warning: This simp argument is unused:
+  deriv_const_mul
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [partialV, explicitPartialV, v, v₁, v₂, v₃, Function.update, deriv_mul, deriv_sub, deriv_add,
+    deriv_mul_const]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Mazya43Analytic.lean:287:10: warning: This simp argument is unused:
+  deriv_mul_const
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [partialV, explicitPartialV, v, v₁, v₂, v₃, Function.update, deriv_mul, deriv_sub, deriv_add,
+    deriv_const_mul]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Mazya43Analytic.lean:287:27: warning: Unused tactic linter: `<;>` can be replaced with `;`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Mazya43Analytic.lean:287:27: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'Mazya43Analytic.pPlus_gt_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Mazya43Analytic.pMinus_gt_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Mazya43Analytic.inv_pPlus' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Mazya43Analytic.inv_pMinus' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Mazya43Analytic.endpoint_plus' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Mazya43Analytic.endpoint_minus' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Mazya43Analytic.planar_endpoint_plus' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Mazya43Analytic.planar_endpoint_minus' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Mazya43Analytic.v₁_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Mazya43Analytic.v_normSq_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Mazya43Analytic.v_radius_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Mazya43Analytic.v_nonzero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Mazya43Analytic.dual_square' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Mazya43Analytic.dual_scalar_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Mazya43Analytic.dual_quartic_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Mazya43Analytic.dual_pointwise' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Mazya43Analytic.dual_integral' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Mazya43Analytic.transform_column' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Mazya43Analytic.transform_divergence' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Mazya43Analytic.cutoff_expansion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Mazya43Analytic.cubic_dominates_quadratic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Mazya43Analytic.localization_numeric' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Mazya43Analytic.partialV_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Mazya43Analytic.transform_component_deriv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Mazya43Analytic.transform_powers' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Mazya43Analytic.real_defect_negative' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Mazya43Analytic.real_endpoint_plus_negative' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Mazya43Analytic.real_endpoint_minus_negative' depends on axioms: [propext, Classical.choice, Quot.sound]
+Try this:
+  [apply] ring_nf
+  
+  The `ring` tactic failed to close the goal. Use `ring_nf` to obtain a normal form.
+    
+  Note that `ring` works primarily in *commutative* rings. If you have a noncommutative ring, abelian group or module, consider using `noncomm_ring`, `abel` or `module` instead.
+FourierBridge.lean:66:20: warning: Unused tactic linter: `<;>` can be replaced with `;`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+FourierBridge.lean:66:20: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'Mazya43Fourier.mode_interval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Mazya43Fourier.mode_box' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Mazya43Fourier.mode3_box' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Mazya43Fourier.mode3_integrable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Mazya43Fourier.finite_sum_integral' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Mazya43Fourier.mode3_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Mazya43Fourier.product_integral' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Mazya43Fourier.weighted_square_integral' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Mazya43Energy.trig_integral' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Mazya43Energy.sep_integral' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Mazya43Energy.derivative_sep' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Mazya43Energy.sep_integrable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Mazya43Energy.gradient_integral' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Mazya43Energy.divergence_integral' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Mazya43Energy.exact_energy_integral' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Mazya43Energy.exact_energy_mean' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Mazya43Energy.actual_dual_integral' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Mazya43Energy.periodic_negative' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS: 46 kernel-audited analytic declarations. No complete PDE theorem claimed.
