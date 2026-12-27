@@ -2,9 +2,10 @@
 
 **Research author:** Rafik Zeraoulia (Algeria). The Lean companion was developed with AI assistance.
 
-This repository accompanies the proposed counterexample in *A Computer-Assisted Counterexample to a Sharp Lp-Dissipativity Conjecture for the Three-Dimensional Lamé Operator*. It preserves the original v1.0.1 certificate and Python verification package and adds nine kernel-audited arithmetic lemmas and an independent Lean exact-integer Fourier computation.
+This repository accompanies the published counterexample in *A Computer-Assisted Counterexample to a Sharp Lp-Dissipativity Conjecture for the Three-Dimensional Lamé Operator*. It preserves the original v1.0.1 certificate and Python verification package and adds nine kernel-audited arithmetic lemmas and an independent Lean exact-integer Fourier computation.
 
-- Manuscript: https://www.preprints.org/manuscript/202606.1105/v1
+- Published article: Integral Equations and Operator Theory 98:52 (2026), https://doi.org/10.1007/s00020-026-02874-6
+- Preprint: https://www.preprints.org/manuscript/202606.1105/v1
 - Manuscript record: https://zenodo.org/records/20719386
 
 ## Mathematical and verification scope
@@ -24,11 +25,11 @@ Three distinct levels of assurance must not be conflated:
 
 1. **Kernel-checked arithmetic:** Seven concrete exact rational identities/inequalities and two general conditional implication lemmas. The concrete proofs use `decide +kernel`, not native_decide. The integer implication uses omega. The rational implication uses standard library lemmas. All nine axiom audits report only propext, Classical.choice and Quot.sound.
 2. **Executable exact certificate recomputation:** Lean independently constructs the Laurent polynomials of the periodic vector field, differentiates and multiplies them, checks conjugate symmetry, computes the weighted square convolutions using exact arbitrary-size integers, and compares the resulting energy and lower bound against the deposited values. This is a compiled program check, not a kernel theorem that the program implements the full Fourier calculation correctly. Python is used only to decode the original NPZ into integer rows for this Lean calculation; the exporter checks the SHA-256 digest of the original binary.
-3. **Analytic proof:** The Fourier-to-integral identities, analytic lower bound relating D to L, the PDE dissipativity reduction and localization to compactly supported fields are not formally certified in this repository. They remain subject to mathematical review of the manuscript. This is NOT a claim of a fully kernel-verified disproof of Problem 43.
+3. **Partial analytic kernel proof:** See [`analytic/`](analytic/README.md) for 46 new audited declarations, including three-dimensional Fourier orthogonality and convolution, the actual field derivatives, exact gradient and divergence energy integrals, integrated dual inequality, transformation and cutoff identities, and conditional periodic negativity. All passed Lean 4.37.0-rc1 with pinned Mathlib and only standard axioms. The actual finite certificate evaluation inside the kernel, full localization, and PDE integration-by-parts bridge remain outstanding. This is NOT a claim of a fully kernel-verified disproof of Problem 43.
 
 ## Reproduce
 
-Requirements: Lean 4.37.0-rc1 (pinned in lean-toolchain), Python 3.10+ and NumPy. Elan selects the specified Lean toolchain. No Mathlib dependency is required.
+Requirements: Lean 4.37.0-rc1 (pinned in lean-toolchain), Python 3.10+ and NumPy. Elan selects the specified Lean toolchain. No Mathlib dependency is required for the original root verifier. The separate [analytic project](analytic/README.md) requires pinned Mathlib.
 
 ```sh
 python -m pip install numpy
@@ -53,3 +54,4 @@ ee4faf41ff53d3d87ac00da6e7cc814051c0f7aaa38ce90d9134a8ee26b84d16
 ```
 
 The original archive contains CITATION.cff, SHA256SUMS.txt, both reference outputs and license notices. Cite the research manuscript and its original software/data package when reusing this work.
+
