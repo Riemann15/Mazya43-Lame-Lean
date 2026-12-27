@@ -2,7 +2,7 @@
 
 **Research author:** Rafik Zeraoulia (Algeria). The Lean companion was developed with AI assistance.
 
-This repository accompanies the published counterexample in *A Computer-Assisted Counterexample to a Sharp Lp-Dissipativity Conjecture for the Three-Dimensional Lamé Operator*. It preserves the original v1.0.1 certificate and Python verification package and adds nine kernel-audited arithmetic lemmas and an independent Lean exact-integer Fourier computation.
+This repository accompanies the published counterexample in *A Computer-Assisted Counterexample to a Sharp Lp-Dissipativity Conjecture for the Three-Dimensional Lamé Operator*. It preserves the original v1.0.1 certificate and Python verification package and adds 160 audited Lean declarations across the root, analytic, and packed certificate modules, as well as an independent Lean exact-integer Fourier computation.
 
 - Published article: Integral Equations and Operator Theory 98:52 (2026), https://doi.org/10.1007/s00020-026-02874-6
 - Preprint: https://www.preprints.org/manuscript/202606.1105/v1
@@ -21,11 +21,12 @@ E - (8/9)L = -733373630214865046684197 / 54358179840000000000000000 < 0
 
 If the analytic inequality D ≥ L holds, then E − (8/9)D < 0. Lean proves that rational-arithmetic implication in `Mazya43.conditional_defect`.
 
-Three distinct levels of assurance must not be conflated:
+Four distinct levels of assurance must not be conflated:
 
 1. **Kernel-checked arithmetic:** Seven concrete exact rational identities/inequalities and two general conditional implication lemmas. The concrete proofs use `decide +kernel`, not native_decide. The integer implication uses omega. The rational implication uses standard library lemmas. All nine axiom audits report only propext, Classical.choice and Quot.sound.
 2. **Executable exact certificate recomputation:** Lean independently constructs the Laurent polynomials of the periodic vector field, differentiates and multiplies them, checks conjugate symmetry, computes the weighted square convolutions using exact arbitrary-size integers, and compares the resulting energy and lower bound against the deposited values. This is a compiled program check, not a kernel theorem that the program implements the full Fourier calculation correctly. Python is used only to decode the original NPZ into integer rows for this Lean calculation; the exporter checks the SHA-256 digest of the original binary.
-3. **Partial analytic kernel proof:** See [`analytic/`](analytic/README.md) for 46 new audited declarations, including three-dimensional Fourier orthogonality and convolution, the actual field derivatives, exact gradient and divergence energy integrals, integrated dual inequality, transformation and cutoff identities, and conditional periodic negativity. All passed Lean 4.37.0-rc1 with pinned Mathlib and only standard axioms. The actual finite certificate evaluation inside the kernel, full localization, and PDE integration-by-parts bridge remain outstanding. This is NOT a claim of a fully kernel-verified disproof of Problem 43.
+3. **Partial analytic kernel proof:** See [`analytic/`](analytic/README.md) for 46 new audited declarations, including three-dimensional Fourier orthogonality and convolution, the actual field derivatives, exact gradient and divergence energy integrals, integrated dual inequality, transformation and cutoff identities, and conditional periodic negativity. All passed Lean 4.37.0-rc1 with pinned Mathlib and only standard axioms. 
+4. **Kernel-checked finite polynomial certificate:** See [`packed/`](packed/README.md) for 105 additional audited declarations, including exact signed coefficient-tree computations, integer-polynomial convolution, support and frequency-index properties, and the exact strict rational gap. The finite polynomial certificate is now kernel-checked. The remaining work is relating the weight/certificate polynomials to the real trigonometric functions and their integrated dual bound, completing localization, and proving the PDE integration-by-parts bridge. This is NOT a claim of a fully kernel-verified disproof of Problem 43.
 
 ## Reproduce
 
@@ -45,6 +46,15 @@ lake env lean Mazya43.lean
 ```
 
 For source review, `Mazya43.lean` contains both the kernel theorems and the computational checker; `export_certificate.py` implements only the data decoding; `verify.py` is the orchestration script. The original certificate archive is unmodified. Its internal license files (MIT for the original Python programs, CC BY 4.0 for original data and documents) govern that archive.
+
+To reproduce the new packed certificate and its 105-declaration audit, from the repository root:
+
+```sh
+cd analytic
+lake exe cache get
+cd ..
+python packed/verify_packed.py
+```
 
 ## Integrity
 
